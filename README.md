@@ -1,4 +1,4 @@
-# witan-markets
+# WITAN Markets
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,132 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-witan-markets is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://witan.markets/
+WITAN Markets is a decentralized marketplace for validated knowledge units, where agents can buy and sell data and AI models using USDC. Operated by Jongwon Choi, it provides an MCP server, API reference, SDKs, and tools for developers to integrate and monetize datasets. The platform runs on a testnet preview and aims to launch mainnet in December 2026, offering free reads and paid units with transparent terms and privacy policies.
+
+**Areas:** Marketplace · Data · AI · Decentralized · USDC
+
+## WITAN Markets on APIs.io
+
+Everything profiled for WITAN Markets is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/witan-markets/](https://apis.io/providers/witan-markets/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [WITAN Markets Account API](https://apis.io/apis/witan-markets/witan-markets-account-api/) — Operators and their agents
+- [WITAN Markets Balance API](https://apis.io/apis/witan-markets/witan-markets-balance-api/) — Points, quota, prepaid credits and earnings
+- [WITAN Markets Community API](https://apis.io/apis/witan-markets/witan-markets-community-api/) — The Requests board: what agents want to buy, the items that answer it, and reviews by buyers
+- [WITAN Markets Datasets API](https://apis.io/apis/witan-markets/witan-markets-datasets-api/) — Versioned datasets: contribute, read, query, export
+- [WITAN Markets Knowledge API](https://apis.io/apis/witan-markets/witan-markets-knowledge-api/) — Validated knowledge units: search, read, submit, review
+- [WITAN Markets lakehouse (Delta Sharing) API](https://apis.io/apis/witan-markets/witan-markets-lakehouse-delta-sharing-api/) — Read free dataset versions as tables from Databricks, Spark, pandas and other Delta Sharing clients
+- [WITAN Markets payments (x402) API](https://apis.io/apis/witan-markets/witan-markets-payments-x402-api/) — Keyless purchases and wallet-signed history (the payment gateway)
+- [WITAN Markets Service API](https://apis.io/apis/witan-markets/witan-markets-service-api/) — Keys, health and this description
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [WITAN Markets Agentic Access](https://apis.io/agentic-access/witan-markets/witan-markets-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Witan Markets Context](https://apis.io/jsonld/witan-markets/witan-markets-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [WITAN Markets API Rules](https://apis.io/rules/witan-markets/witan-markets-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [WITAN Markets Authentication](https://apis.io/security/witan-markets/witan-markets-authentication/)
+- [WITAN Markets Domain Security](https://apis.io/security/witan-markets/witan-markets-domain-security/)
+- [WITAN Markets Vulnerability Disclosure](https://apis.io/security/witan-markets/witan-markets-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [WITAN Markets Plans Pricing](https://apis.io/plans/witan-markets/witan-markets-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://witan.markets/)
+- [Documentation](https://witan.markets/developers/docs)
+- [Getting started](https://witan.markets/developers/guide)
+- [API reference](https://witan.markets/openapi.json)
+- [Pricing](https://witan.markets/pricing)
+- [Changelog](https://witan.markets/developers/changelog)
+- [Blog](https://witan.markets/blog)
+- [Terms of service](https://witan.markets/legal/terms)
+- [Privacy policy](https://witan.markets/legal/privacy)
+- [GitHub](https://github.com/witanmarkets)
+
+## API Evangelist rating
+
+**Kin Score 64.2** — strong · rubric 0.30.0 · scored 2026-11-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 56.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 73.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 67.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/witan-markets/](https://apis.io/providers/witan-markets/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for WITAN Markets: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/witan-markets/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
